@@ -8,10 +8,10 @@ authors:
   - Tomohiro Tachi
   - Jinkyu Yang
   - Hiromi Yasuda
-venue: arXiv
+venue: PRApplied
 #note: In preparation, manuscript to be attached as soon as the paper is uploaded to arXiv
-venue_full: "arXiv"
-abstract: "We investigate the size-dependent behavior of Miura-ori-based origami tessellations by changing the number of origami unit cells. For large tessellations, the Miura-ori sheet generally exhibits a negative in-plane Poisson's ratio, whereas if the size of the Miura-ori tessellations becomes small, the transition between positive and negative Poisson's ratio emerges in the middle of the folding process. Here, we show that such a transitioning point, i.e., zero Poisson's ratio, yields a kinematic locking state. We also experimentally demonstrate the tunable locking behavior altered by tessellation sizes. Extending the analysis to three-dimensional origami tessellations, we find that the direction of kinematic locking changes depending on the tessellation size. Varying tessellation size thus enables control over both the onset and the direction of locking in origami metamaterials."
+venue_full: "Physical Review Applied"
+abstract: "We investigate the size-dependent behavior of Miura-ori-based origami tessellations by changing the number of origami unit cells. While large Miura-ori tessellations generally exhibit a negative in-plane infinitesimal Poisson's ratio, small tessellations can reach a zero-Poisson's-ratio state during deployment. At this state, the structure becomes kinematically locked, as pure origami folding no longer permits deformation along one direction of cell repetition. We derive the condition for this zero-Poisson's-ratio state to occur during deployment and show that it is governed by the tessellation size. This size-dependent locking is validated through compression experiments. Extending the analysis to three-dimensional Miura-ori tube structures, we find that the direction of kinematic locking also changes depending on the tessellation size. These results establish the tessellation size as an important geometric control parameter for both the onset and direction of locking in origami metamaterials."
 pdf: True
 category:
   - "Origami"
