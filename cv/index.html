@@ -10,7 +10,7 @@ description: Curriculum vitae of Chaewon Baek
 <div class="container py-4">
     <div class="row">
         <div class="col-12">
-            <main>
+            <div class="cv-page">
                 <header>
                   <h1>Chaewon Baek <a class="pdf" href="{{ '/assets/pdf/Chaewon_CV_260319.pdf' | relative_url }}" rel="external"><i class="fas fa-file-pdf"></i> <b>PDF</b></a></h1>
                   <p><a href="#" class="cryptedmail"
@@ -21,6 +21,7 @@ description: Curriculum vitae of Chaewon Baek
                 </header>
                 <section id="education">
                   <h2>Education</h2>
+                  <div class="dated-entry"><div class="dated-date">2026 – present</div><div class="dated-content"><b><a href="https://www.berkeley.edu/">University of California, Berkeley</a></b>, Berkeley, CA<br>Ph.D. in Mechanical Engineering</div></div>
                   <div class="dated-entry">
                       <div class="dated-date">2019 - 2026</div>
                       <div class="dated-content"><b><a href="https://snu.ac.kr/">Seoul National University</a></b>, Seoul, Korea<br>
@@ -36,7 +37,8 @@ description: Curriculum vitae of Chaewon Baek
                 </div>
                 </section>
                 <section id="research">
-                  <h2>Research Experience</h2>                  
+                  <h2>Research Experience</h2>
+                  <div class="dated-entry"><div class="dated-date">2026 – present</div><div class="dated-content"><b><a href="https://gu.berkeley.edu/">Gu Research Group</a></b>, UC Berkeley, PI: Prof. Grace X. Gu<br>Graduate researcher</div></div>                  
                   <div class="dated-entry">
                     <div class="dated-date">2023 - </div>
                     <div class="dated-content">
@@ -76,10 +78,10 @@ description: Curriculum vitae of Chaewon Baek
                       <div class="dated-content"><a style="font-weight: 400" href="{{ '/publication/' | append: pub.slug | relative_url }}">{{ pub.title }}</a><br>
                         {% for author in pub.authors %}
                         {% assign author_data = site.data.people.people | where:"name", author | first %}
-                        {% if author == "Donghoon Shin" %}<a style="font-weight: 400 !important" href="https://donghoon.io">Donghoon Shin</a>{% if pub.coauthors contains author %}*{% endif %}{% else %}{% if pub.coauthors contains author %}{% if author_data.website %}<a href="{{ author_data.website }}" class="coauthor" style="font-weight: 400 !important">{{ author }}</a>*{% else %}<span class="coauthor" style="font-weight: 400 !important">{{ author }}</span>*{% endif %}{% else %}{% if author_data.website %}<a href="{{ author_data.website }}" class="coauthor">{{ author }}</a>{% else %}<span class="coauthor">{{ author }}</span>{% endif %}{% endif %}{% endif %}{% unless forloop.last%}, {% endunless %}
+                        {% if author == "Chaewon Baek" %}<strong>Chaewon Baek</strong>{% if pub.coauthors contains author %}*{% endif %}{% else %}{% if pub.coauthors contains author %}{% if author_data.website %}<a href="{{ author_data.website }}" class="coauthor" style="font-weight: 400 !important">{{ author }}</a>*{% else %}<span class="coauthor" style="font-weight: 400 !important">{{ author }}</span>*{% endif %}{% else %}{% if author_data.website %}<a href="{{ author_data.website }}" class="coauthor">{{ author }}</a>{% else %}<span class="coauthor">{{ author }}</span>{% endif %}{% endif %}{% endif %}{% unless forloop.last%}, {% endunless %}
                         {% endfor %}{% if pub.coauthors %}<span style="font-size: .8rem; font-weight: 300" class="ms-2">(* co-first authorship)</span>{% endif %}
                         <br>
-                        {{ pub.venue }}.{% if pub.note %} <span style="font-weight: 200 !important">({{ pub.note}})</span>{% endif %}<br>
+                        {{ pub.venue }}.{% if pub.note %} <span >({{ pub.note}})</span>{% endif %}<br>
                         {% if pub.award %}<i class="fas fa-medal"></i><span style="font-weight: 400">{{ pub.award }}</span><br>{% endif %}
                       </div>
                     </div>
@@ -192,58 +194,8 @@ description: Curriculum vitae of Chaewon Baek
                       Fluid Mechanics (M2794.001300)</div>
                   </div>
                 </section>
-                <!-- <section id="service">
-                  <h2>Services</h2>
-                  <h3>Program Committee</h3>
-                  <div class="oneline-entries">
-                    <div class="dated-entry">
-                      <div class="dated-date">2024, 2025</div>
-                      <div class="dated-content">ACM CHI</div>
-                    </div>
-                    <div class="dated-entry">
-                      <div class="dated-date">2025</div>
-                      <div class="dated-content">ACM IUI</div>
-                    </div>
-                  </div>
-                  <h3>Reviewer</h3>
-                  <div class="oneline-entries">
-                    <div class="dated-entry">
-                      <div class="dated-date">2020 -</div>
-                      <div class="dated-content">ACM CHI</div>
-                    </div>
-                    <div class="dated-entry">
-                      <div class="dated-date">2024</div>
-                      <div class="dated-content">ACM CSCW</div>
-                    </div>
-                    <div class="dated-entry">
-                      <div class="dated-date">2023</div>
-                      <div class="dated-content">ACM DIS</div>
-                    </div>
-                    <div class="dated-entry">
-                      <div class="dated-date">2021</div>
-                      <div class="dated-content">ACM MobileHCI</div>
-                    </div>
-                    <div class="dated-entry">
-                      <div class="dated-date">2021</div>
-                      <div class="dated-content">Journal of Medical Internet Research</div>
-                    </div>
-                  </div>
-                  <h3>Admission Committee</h3>
-                  <div class="oneline-entries">
-                    <div class="dated-entry">
-                      <div class="dated-date">2023</div>
-                      <div class="dated-content">Student reviewer for UW HCDE Ph.D. admission</div>
-                    </div>
-                  </div>
-                  <h3>Student Volunteer</h3>
-                  <div class="oneline-entries">
-                    <div class="dated-entry">
-                      <div class="dated-date">2020</div>
-                      <div class="dated-content">ACM ISS</div>
-                    </div>
-                  </div>
-                </section> -->
-              </main>
+                
+              </div>
         </div>
     </div>
 </div>
@@ -255,58 +207,4 @@ description: Curriculum vitae of Chaewon Baek
   })
 </script>
 
-<style>
-    /* reset base styles */
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-  
-    /* page header */
-    header { margin-bottom: 2rem; padding-left: 6.5rem; }
-    header h1 { font-size: 1.5rem; }
-    header p { margin: .5rem 0; font-size: 1rem !important}
 
-    main b {font-weight: 500}
-  
-    /* normal body content */
-    h2 { font-size: 1.1rem; margin-bottom: 0.75rem; margin-left: 6.5rem; text-transform: uppercase; }
-    h3 { border-bottom: 1px solid black; font-size: .9rem; margin: 1rem 0 .5rem 6.5rem }
-    p { margin-bottom: 0.5rem; }
-    a { color: inherit; /*#0000ee;*/ }
-    section { margin-bottom: 3rem; }
-  
-    /* misc */
-    .pdf { font-size: .9rem !important; font-weight: 300; margin-left: 1.5rem; white-space: nowrap;}
-    .pdf i { margin-right: .1rem;}
-    
-    .material { font-size: small; margin-left: .5rem;}
-    :global(i) {
-      padding-right: 4px !important
-    }
-  
-    /* dated entries */
-    .dated-entry { display: flex; flex-flow: row wrap; position: relative; margin-bottom: 1rem; }
-    .dated-date { width: 6.5rem; text-align: right; padding-top: .15rem; padding-right: 1.5rem; font-size: .8rem }
-    .dated-content { width: calc(100% - 6.5rem); font-size: .95rem}
-  
-    .oneline-entries { margin-bottom: 0.5rem; }
-    .oneline-entries .dated-entry { margin-bottom: 0; }
-  
-    /* hide extra awards info for now, not sure what to include */
-    #awards em { display: none; }
-    
-    .author-tooltip {
-      font-weight: 400;
-      font-size: .8rem !important;
-      text-align: center;
-    }
-  
-    /* on narrow displays, make the font smaller */
-    @media (max-width: 480px) {
-      html { font-size: 14px; }
-    }
-  
-    /* when printing, make the font smaller and the page full-width */
-    @media print {
-      html { font-size: 12px; }
-      main { margin-top: 0; max-width: 100%; }
-    }
-    </style>

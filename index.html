@@ -1,351 +1,46 @@
 ---
 layout: default
 title: Chaewon Baek
-description: Undergraduate Student at Seoul National University
+description: Ph.D. student in Mechanical Engineering at UC Berkeley
 ---
-
-{% assign projects = site.data.project-main.project %}
-{% assign news = site.data.news.list %}
-{% assign artworks = site.data.music.musics %}
-{% assign musics = site.data.music.musics %}
-
-<div class="container pt-3 pb-4">
-    <div class="container vertical-center">
-        <div class="row">
-            <div class="col-12 col-md-8 col-xxl-9 ps-0 align-self-center">
-                <div class="intro-text">
-                    <h4>Chaewon Baek <img class="flag" src="{{ 'assets/images/misc/flag.svg' | relative_url }}"/></h4>
-                    <div class="d-flex mx-2 mt-4 mb-3 justify-content-center d-md-none items-center">
-                        <div class="wrapper">
-                            <input checked type="radio" name="slider-mobile" id="slide1-mobile" />
-                            <input type="radio" name="slider-mobile" id="slide2-mobile" />
-                            <input type="radio" name="slider-mobile" id="slide3-mobile" />
-                            <input type="radio" name="slider-mobile" id="slide4-mobile" />
-                            <input type="radio" name="slider-mobile" id="slide5-mobile" />
-                            <input type="radio" name="slider-mobile" id="slide6-mobile" />
-                            <input type="radio" name="slider-mobile" id="slide7-mobile" />
-                            <input type="radio" name="slider-mobile" id="slide8-mobile" />
-
-                            <div class="slider-wrapper">
-                                <div class="inner">
-                                    <article><img src="/assets/images/chaewon_1.jpg" class="slider-img" /></article>
-                                    <article><img src="/assets/images/chaewon_2.jpg" class="slider-img" /></article>
-                                    <article><img src="/assets/images/chaewon_3.jpg" class="slider-img" /></article>
-                                    <article><img src="/assets/images/chaewon_4.jpg" class="slider-img" /></article>
-                                    <article><img src="/assets/images/chaewon_5.jpg" class="slider-img" /></article>
-                                    <article><img src="/assets/images/chaewon_6.jpg" class="slider-img" /></article>
-                                    <article><img src="/assets/images/chaewon_7.jpg" class="slider-img" /></article>
-                                    <article><img src="/assets/images/chaewon_8.jpg" class="slider-img" /></article>
-                                </div>
-                                <div class="slider-dot-control">
-                                    <label for="slide1-mobile"></label>
-                                    <label for="slide2-mobile"></label>
-                                    <label for="slide3-mobile"></label>
-                                    <label for="slide4-mobile"></label>
-                                    <label for="slide5-mobile"></label>
-                                    <label for="slide6-mobile"></label>
-                                    <label for="slide7-mobile"></label>
-                                    <label for="slide8-mobile"></label>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <p class="mt-3">
-                        I am a first year Ph.D. student in <a href="https://me.berkeley.edu/">Mechanical Engineering</a> at <a href="https://www.berkeley.edu/">University of California, Berkeley</a>, where I conduct research under the supervision of <a href="https://gu.berkeley.edu/people/grace-x-gu/">Prof. Grace X. Gu</a>.</p>
+<section class="home-intro">
+  <div class="home-heading">
+    <h1>Chaewon Baek</h1>
+    <p class="affiliation">Ph.D. Student in Mechanical Engineering<br><a href="https://www.berkeley.edu/">University of California, Berkeley</a></p>
+  </div>
+  <img class="home-portrait" src="{{ '/assets/images/chaewon_1.jpg' | relative_url }}" alt="Chaewon Baek">
+  <div class="intro-text">
+    <p class="mt-3">
+                        I am a first-year Ph.D. student in <a href="https://me.berkeley.edu/">Mechanical Engineering</a> at <a href="https://www.berkeley.edu/">University of California, Berkeley</a>, where I conduct research under the supervision of <a href="https://gu.berkeley.edu/people/grace-x-gu/">Prof. Grace X. Gu</a>.</p>
                     <p> Prior to joining UC Berkeley, I received my B.S. in <a href="https://me.snu.ac.kr/en/">Mechanical Engineering</a> with a double major in <a href = "https://ece.snu.ac.kr/en">Electrical & Computer Engineering</a> at <a href="https://en.snu.ac.kr/index.html">Seoul National University</a>.
                     During my undergraduate studies, I conducted research on <b>origami structures and metamaterials</b> at <a href = "https://starlab.snu.ac.kr/">SNU Transformative Architecture Laboratory (STAR Lab)</a> under the guidance of <a href = "https://scholar.google.com.sg/citations?user=KkRZ5fwAAAAJ&hl=en">Prof. Jinkyu Yang</a>.</p>
                     <p>I was also a visiting researcher at <a href = "https://www.isas.jaxa.jp/en/">Japan Aerospace Exploration Agency(JAXA) Institute of Space and Aeronautical Science(ISAS)</a>, where I collaborated with <a href = "https://scholar.google.com/citations?user=u-amiJoAAAAJ&hl=en">Prof. Hiromi Yasuda</a>.</p>
-                    <!-- <p>My research interest is in geometry-controlled design of lightweight and reconfigurable structures, broadly encompassing deployable origami structures, soft materials, bio-inspired actuation, and additive manufacturing. For more info, please check out my CV and projects!</p> -->
+                    
                     <p>I am currently interested in how geometry can change and program the mechanical behavior in physical systems. This led me to conduct various analytical and experimental studies on origami structures and architected materials. Throughout my Ph.D, I seek to actively explore structure-encoded sensing and actuation for physically intelligent robotic systems.</p>
                     <p> For more info, please check out my <a href="https://kaygon.github.io/cv/">CV</a> and <a href="https://kaygon.github.io/project">Projects</a>!</p>
                     <p>Outside of research, I also have diverse interests in Origami artworks, Painting, Photography, and Design. <a href="{{ '/artwork/' | relative_url }}"><span style="white-space: nowrap;">Check out my Artworks!</span></a></p>
-                </div>
-            </div>
-            <div class="d-none d-md-block col-12 col-md-4 col-xxl-3 align-self-center text-center">
-                <div class="wrapper">
-                    <input checked type="radio" name="slider-desktop" id="slide1-desktop" />
-                    <input type="radio" name="slider-desktop" id="slide2-desktop" />
-                    <input type="radio" name="slider-desktop" id="slide3-desktop" />
-                    <input type="radio" name="slider-desktop" id="slide4-desktop" />
-                    <input type="radio" name="slider-desktop" id="slide5-desktop" />
-                    <input type="radio" name="slider-desktop" id="slide6-desktop" />
-                    <input type="radio" name="slider-desktop" id="slide7-desktop" />
-                    <input type="radio" name="slider-desktop" id="slide8-desktop" />
-
-                    <div class="slider-wrapper">
-                        <div class="inner">
-                            <article><img src="/assets/images/chaewon_1.jpg" class="w-100" /></article>
-                            <article><img src="/assets/images/chaewon_2.jpg" class="w-100" /></article>
-                            <article><img src="/assets/images/chaewon_3.jpg" class="w-100" /></article>
-                            <article><img src="/assets/images/chaewon_4.jpg" class="w-100" /></article>
-                            <article><img src="/assets/images/chaewon_5.jpg" class="w-100" /></article>
-                            <article><img src="/assets/images/chaewon_6.jpg" class="w-100" /></article>
-                            <article><img src="/assets/images/chaewon_7.jpg" class="w-100" /></article>
-                            <article><img src="/assets/images/chaewon_8.jpg" class="w-100" /></article>
-                        </div>
-                        <div class="slider-dot-control">
-                            <label for="slide1-desktop"></label>
-                            <label for="slide2-desktop"></label>
-                            <label for="slide3-desktop"></label>
-                            <label for="slide4-desktop"></label>
-                            <label for="slide5-desktop"></label>
-                            <label for="slide6-desktop"></label>
-                            <label for="slide7-desktop"></label>
-                            <label for="slide8-desktop"></label>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <p class="mt-3">
-      <a href="#" class="cryptedmail"
+    <p class="contact-links"><a href="#" class="cryptedmail"
         data-name="cwb1207"
         data-domain="snu"
         data-tld="ac.kr"
         onclick="window.location.href = 'mailto:' + this.dataset.name + '@' + this.dataset.domain + '.' + this.dataset.tld; return false;">
         <i class="fa-solid fa-envelope" style="margin-right: .3rem;"></i>
-      </a>
-    </p>
-</div>
-<!-- <div class="container">
-    <p style="font-weight: 500 !important; text-transform: uppercase;">Recent projects</p>
-	<div class="scroller">
-		<div class="scroller-inner">
-            {% for project in projects %}
-			<div class="paper-container non-select">
-                <img src="{{ '/assets/images/main-project/' | append: project.image | relative_url }}" alt="" style="height: auto; width: 100%;">
-                <p class="pt-2 mt-md-2" style="font-size: .85rem; font-weight: 300 !important; line-height: 1rem; text-align: center;">{{ project.title }}{% if project.venue %}<a class="project-venue" href="{{ project.slug | prepend: 'publication/' | relative_url }}">{{ project.venue }}</a>{% endif %}</p>
-			</div>
-            {% endfor %}
-		</div>
-	</div>
-    <div class="d-flex flex-row-reverse mt-4">
-        <a href="{{ 'project' | relative_url }}" class="view-all">> View All</a>
+      </a> · <a href="{{ '/cv/' | relative_url }}">CV</a> · <a href="https://www.linkedin.com/in/chaewon-baek-7722542b6/">LinkedIn</a> · <a href="https://github.com/Kaygon">GitHub</a></p>
+  </div>
+</section>
+<section class="selected-research">
+  <h2>Selected Research</h2>
+  {% assign featured = site.publication | where: "featured", true | sort: "year" | reverse %}
+  {% for paper in featured %}
+  <article class="featured-paper">
+    <img src="{{ '/assets/images/publication/' | append: paper.slug | append: '.jpg' | relative_url }}" alt="" loading="lazy">
+    <div>
+      <h3><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></h3>
+      <p class="paper-meta">{{ paper.authors | join: ', ' }}</p>
+      <p class="paper-meta">{{ paper.venue_full | default: paper.venue }}, {{ paper.year }}</p>
+      {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">Paper</a> · {% endif %}<a href="{{ paper.url | relative_url }}">Project</a>
     </div>
-</div> -->
-<!-- <div class="container">
-    <p style="font-weight: 500 !important; text-transform: uppercase;">News</p>
-    <div class="row mt-4">
-        {% for new in news limit: 4 %}
-        <div class="col-12 col-sm-6">
-            <p class="mb-0" style="font-weight: 400 !important;">{{ new.title }}</p>
-            <p class="mb-1" style="font-size: .8rem; font-weight: 200 !important;">{{ new.date | date: "%b %-d, %Y" }}</p>
-            <p style="font-weight: 300 !important;">{{ new.description }}</p>
-            <hr>
-        </div>
-        {% endfor %}
-    </div>
-    <div class="d-flex flex-row-reverse mt-4">
-        <a href="{{ 'news' | relative_url }}" class="view-all">> View All</a>
-    </div>
-</div> -->
-
-
-
-<!-- <div class="container">
-    <div class="d-flex flex-row-reverse mt-4">
-        <p class="misc-news"><i class="fa-solid fa-rocket" style="margin-right: .5rem;"></i>I also have a diverse interest in Origami, Painting, Photography, and Design. <a href="{{ '/artwork/' | relative_url }}"><span style="white-space: nowrap;">Check out my Artworks!</span></a></p>
-    </div>
-</div> -->
-
-<style>
-.wrapper {
-    margin: 1em auto;
-    position: relative;
-    width: 100%;          /* ✅ 추가: flex 안에서도 꽉 차게 */
-}
-
-.intro-text {
-    max-width: 720px;   /* adjust to taste: 650–780px usually works well */
-}
-
-input {
-    display: none;
-}
-
-.inner {
-    width: 100%;
-    position: relative;
-    height: 100%;
-}
-
-article {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    opacity: 0;
-    transition: opacity 800ms ease;
-}
-
-article img {
-    width: 100%;
-    height: auto;
-}
-
-/*---- SET UP CONTROL ----*/
-.slider-dot-control {
-    position: absolute;
-    width: 100%;
-    bottom: 10px;
-    text-align: center;
-}
-
-.slider-dot-control label {
-    cursor: pointer;
-    border-radius: 5px;
-    display: inline-block;
-    width: 10px;
-    height: 10px;
-    background: #bbb;
-    transition: all 0.3s;
-}
-
-.slider-dot-control label:hover {
-    background: #ccc;
-    border-color: #777;
-}
-
-/* Slider Styling */
-.slider-wrapper {
-    width: 100%;
-    overflow: hidden;
-    border-radius: 5px;
-    box-shadow: 1px 1px 4px #666;
-    background: #fff;
-    transform: translateZ(0);
-    transition: all 500ms ease-out;
-    position: relative;
-    padding-bottom: 125%;
-    height: 0;
-}
-
-.slider-wrapper .inner {
-    transform: translateZ(0);
-    transition: all 500ms ease-out;
-}
-
-.slider-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;     /* use 'contain' if you never want cropping */
-  display: block;
-}
-
-/*---- SET POSITION FOR SLIDE ----*/
-.slider-dot-control label.active {
-    background: #333;
-}
-
-/* Mobile and Desktop specific rules */
-#slide1-mobile:checked ~ .slider-wrapper article:nth-child(1) { opacity: 1; }
-#slide2-mobile:checked ~ .slider-wrapper article:nth-child(2) { opacity: 1; }
-#slide3-mobile:checked ~ .slider-wrapper article:nth-child(3) { opacity: 1; }
-#slide4-mobile:checked ~ .slider-wrapper article:nth-child(4) { opacity: 1; }
-#slide5-mobile:checked ~ .slider-wrapper article:nth-child(5) { opacity: 1; }
-#slide6-mobile:checked ~ .slider-wrapper article:nth-child(6) { opacity: 1; }
-#slide7-mobile:checked ~ .slider-wrapper article:nth-child(7) { opacity: 1; }
-#slide8-mobile:checked ~ .slider-wrapper article:nth-child(8) { opacity: 1; }
-
-#slide1-mobile:checked ~ .slider-wrapper .slider-dot-control label:nth-child(1) { background: #333; }
-#slide2-mobile:checked ~ .slider-wrapper .slider-dot-control label:nth-child(2) { background: #333; }
-#slide3-mobile:checked ~ .slider-wrapper .slider-dot-control label:nth-child(3) { background: #333; }
-#slide4-mobile:checked ~ .slider-wrapper .slider-dot-control label:nth-child(4) { background: #333; }
-#slide5-mobile:checked ~ .slider-wrapper .slider-dot-control label:nth-child(5) { background: #333; }
-#slide6-mobile:checked ~ .slider-wrapper .slider-dot-control label:nth-child(6) { background: #333; }
-#slide7-mobile:checked ~ .slider-wrapper .slider-dot-control label:nth-child(7) { background: #333; }
-#slide8-mobile:checked ~ .slider-wrapper .slider-dot-control label:nth-child(8) { background: #333; }
-
-#slide1-desktop:checked ~ .slider-wrapper article:nth-child(1) { opacity: 1; }
-#slide2-desktop:checked ~ .slider-wrapper article:nth-child(2) { opacity: 1; }
-#slide3-desktop:checked ~ .slider-wrapper article:nth-child(3) { opacity: 1; }
-#slide4-desktop:checked ~ .slider-wrapper article:nth-child(4) { opacity: 1; }
-#slide5-desktop:checked ~ .slider-wrapper article:nth-child(5) { opacity: 1; }
-#slide6-desktop:checked ~ .slider-wrapper article:nth-child(6) { opacity: 1; }
-#slide7-desktop:checked ~ .slider-wrapper article:nth-child(7) { opacity: 1; }
-#slide8-desktop:checked ~ .slider-wrapper article:nth-child(8) { opacity: 1; }
-
-#slide1-desktop:checked ~ .slider-wrapper .slider-dot-control label:nth-child(1) { background: #333; }
-#slide2-desktop:checked ~ .slider-wrapper .slider-dot-control label:nth-child(2) { background: #333; }
-#slide3-desktop:checked ~ .slider-wrapper .slider-dot-control label:nth-child(3) { background: #333; }
-#slide4-desktop:checked ~ .slider-wrapper .slider-dot-control label:nth-child(4) { background: #333; }
-#slide5-desktop:checked ~ .slider-wrapper .slider-dot-control label:nth-child(5) { background: #333; }
-#slide6-desktop:checked ~ .slider-wrapper .slider-dot-control label:nth-child(6) { background: #333; }
-#slide7-desktop:checked ~ .slider-wrapper .slider-dot-control label:nth-child(7) { background: #333; }
-#slide8-desktop:checked ~ .slider-wrapper .slider-dot-control label:nth-child(8) { background: #333; }
-
-/*---- TABLET ----*/
-@media only screen and (max-width: 850px) and (min-width: 450px) {
-    .slider-wrapper {
-        border-radius: 0;
-    }
-}
-
-/*---- MOBILE----*/
-@media only screen and (max-width: 450px) {
-    .slider-wrapper {
-        border-radius: 0;
-    }
-}
-
-@media only screen and (min-width: 850px) {
-    body {
-        padding: 0 80px;
-    }
-}
-</style>
-
-<script>
-	function addAnimation(scrollers) {
-		scrollers.forEach((scroller) => {
-			scroller.setAttribute("data-animated", true);
-
-			const scrollerInner = scroller.querySelector(".scroller-inner");
-			const scrollerContent = Array.from(scrollerInner.children);
-            
-			scrollerContent.forEach((item) => {
-				const duplicatedItem = item.cloneNode(true);
-				duplicatedItem.setAttribute("aria-hidden", true);
-				scrollerInner.appendChild(duplicatedItem);
-			});
-		});
-	}
-	const scrollers = document.querySelectorAll(".scroller");
-	addAnimation(scrollers);
-
-	// Auto-advance sliders
-	let currentSlide = 1;
-	const totalSlides = 8;
-	let intervalId = setInterval(advanceSliders, 3000);
-
-	function advanceSliders() {
-		currentSlide = currentSlide >= totalSlides ? 1 : currentSlide + 1;
-		const mobileRadio = document.getElementById(`slide${currentSlide}-mobile`);
-		const desktopRadio = document.getElementById(`slide${currentSlide}-desktop`);
-		if (mobileRadio) mobileRadio.checked = true;
-		if (desktopRadio) desktopRadio.checked = true;
-	}
-
-	function restartTimer(newSlide) {
-		clearInterval(intervalId);
-		currentSlide = newSlide;
-		intervalId = setInterval(advanceSliders, 3000);
-	}
-
-	// Add event listeners to dot controls
-	const mobileLabels = document.querySelectorAll('.d-md-none .slider-dot-control label');
-	const desktopLabels = document.querySelectorAll('.d-none.d-md-block .slider-dot-control label');
-
-	mobileLabels.forEach((label, index) => {
-		label.addEventListener('click', () => {
-			restartTimer(index + 1);
-		});
-	});
-
-	desktopLabels.forEach((label, index) => {
-		label.addEventListener('click', () => {
-			restartTimer(index + 1);
-		});
-	});
-</script>
+  </article>
+  {% endfor %}
+  <p><a href="{{ '/publication/' | relative_url }}">All publications →</a></p>
+</section>

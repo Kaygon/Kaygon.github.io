@@ -4,7 +4,7 @@ layout: default
 
 <div class="container py-4">
   <div class="row pb-3">
-    <p class="publication-title">{{ page.title }}</p>
+    <h1 class="publication-title">{{ page.title }}</h1>
     {% if page.note %}
     <p><span style="font-weight: 400">{{ page.venue }}.</span> ({{ page.note }})</p>
     {% else %}
@@ -63,18 +63,19 @@ layout: default
     <img class="publication-image" alt="Landscape" src="{{ page.slug | prepend: '/assets/images/publication/' | append: '.jpg' | relative_url }}"/>
   </div>
   <div class="row mb-5">
-    <p class="section-title">Abstract</p>
+    <h2 class="section-title">Abstract</h2>
     <p>{{ page.abstract }}</p>
   </div>
   <div class="row">
-    <p class="section-title">Materials</p>
+    <h2 class="section-title">Materials</h2>
     <p class="metadata">
+      {% if page.doi %}<a href="https://doi.org/{{ page.doi }}">Paper</a>{% endif %}
       {% if page.venue == "arXiv" or page.note == "to appear" %}<a style="padding-right: 4px" href="{{ page.slug | prepend: '/assets/pdf/' | append: '.pdf' | relative_url }}" rel="external"><i class="fa-solid fa-file-pdf"></i> Preprint</a> {% else %}{% unless page.pdf == false %}<a style="padding-right: 4px" href="{{ page.slug | prepend: '/assets/pdf/' | append: '.pdf' | relative_url }}" rel="external"><i class="fa-solid fa-file-pdf"></i> PDF</a> {% endunless %}{% endif %}
       {% if page.video %}<a style="padding-right: 4px" href="{{ page.video | prepend: 'https://youtu.be/'}}" rel="external"><i class="fa-solid fa-play"></i> Video</a>{% endif %}
       {% if page.slide %}<a style="padding-right: 4px" href="{{ page.slide | prepend: '/assets/pdf/' | relative_url }}" rel="external"><i class="fa-solid fa-file-powerpoint"></i> Slide</a> {% endif %}
       {% if page.poster %}<a style="padding-right: 4px" href="{{ page.poster | prepend: '/assets/pdf/' | relative_url }}" rel="external"><i class="fa-solid fa-presentation-screen"></i> Poster</a> {% endif %}
       {% if page.demo %}<a style="padding-right: 4px" href="{{ page.demo }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-desktop"></i> Demo</a>{% endif %}
-      {% if page.bibtex %}<a style="padding-right: 4px" href="https://donghoon.io" rel="external"><i class="fa-solid fa-book"></i> BibTeX</a>{% endif %}
+      {% if page.bibtex %}<a style="padding-right: 4px" href="{{ page.bibtex }}" rel="external"><i class="fa-solid fa-book"></i> BibTeX</a>{% endif %}
     </p>
   </div>
 </div>

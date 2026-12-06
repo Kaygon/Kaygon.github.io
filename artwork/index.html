@@ -11,31 +11,25 @@ description: Artworks of Chaewon Baek
 <script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js"></script>
 
 <div class="container py-4">
-    <p style="font-weight: 500 !important; text-transform: uppercase;">Artworks</p>
+    <h1>Artworks</h1>
     <div class="row mt-3 g-3 grid">
         {% for proj in artworks %}
         <div class="col-12 col-sm-6 col-md-4 col-lg-3 grid-item">
-            <div class="archive-container" data-bs-toggle="modal" data-bs-target="#modal{{ forloop.index }}">
+            <div class="archive-container" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#modal{{ forloop.index }}" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();this.click();}">
                 <img class="archive-img" src="{{ proj.image | prepend: '/assets/images/artworks/' | relative_url }}">
                 <div class="archive-container-inner">
                     <p class="archive-title">{{ proj.title }}</p>
                     <p class="archive-description">{{ proj.artist }}</p>
-                    <div class="tags">
-                      <p>
-                        {% for tag in proj.tags %}
-                        <a title="" href="">{{ tag }}</a>
-                        {% endfor %}
-                      </p>
-                    </div>
+                    
                 </div>
             </div>
         </div>
-        <div class="modal fade" id="modal{{ forloop.index }}" tabindex="-1" aria-labelledby="exampleModal{{ forloop.index }}" aria-hidden="true">
+        <div class="modal fade" id="modal{{ forloop.index }}" tabindex="-1" aria-labelledby="modalTitle{{ forloop.index }}" aria-hidden="true">
             <div class="modal-dialog modal-lg">
               <div class="modal-content">
                 <div class="modal-header">
                     <div style="display: block !important">
-                        <h5 class="modal-title" id="exampleModalLabel">{{ proj.title }}</h5>
+                        <h5 class="modal-title" id="modalTitle{{ forloop.index }}">{{ proj.title }}</h5>
                         <p class="modal-description">{{ proj.description }}</p>
                         <p class="modal-link">{% if proj.paper %}<a href="{% if proj.paper contains 'http' %} {{ proj.paper }} {% else %} /assets/pdf/{{ proj.paper }} {% endif %}"><i class="fas fa-book"></i>&nbsp; Paper</a> &nbsp;&nbsp;&nbsp; {% endif %}{% if proj.video %}<a href="{{ proj.video }}"><i class="fas fa-play"></i>&nbsp; Video</a> &nbsp;&nbsp;&nbsp; {% endif %}{% if proj.slide %}<a href="/assets/pdf/{{ proj.slide }}"><i class="fas fa-poll-h"></i>&nbsp; Slide</a> &nbsp;&nbsp;&nbsp; {% endif %}{% if proj.appstore %}<a href="{{ proj.appstore }}"><i class="fab fa-app-store-ios"></i>&nbsp; App Store</a> &nbsp;&nbsp;&nbsp; {% endif %}{% if proj.code %}<a href="{{ proj.code }}"><i class="fab fa-github"></i>&nbsp; Code</a> &nbsp;&nbsp;&nbsp; {% endif %}{% if proj.link %}<a href="{{ proj.link }}"><i class="fas fa-external-link"></i>&nbsp; Link</a>{% endif %}</p>
                     </div>
@@ -63,73 +57,4 @@ description: Artworks of Chaewon Baek
 
 </script>
 
-<!-- <div class="container py-4">
-    <p style="font-weight: 500 !important; text-transform: uppercase;">Artworks & Visualizations</p>
-    <div class="row mt-5">
-        <div class="col-12 col-md-3 mb-3 mb-md-0">
-            <p style="font-size: 1rem;">Venn diagram</p>
-        </div>
-        <div class="col-12 col-md-9 mb-3 mb-md-0">
-            <div class="row">
-                <div class="col-12 col-lg-4 px-3 align-self-center">
-                    <div class="venn" id="venn"></div>
-                    <p class="venn-caption">↑ Hover over the diagram</p>
-                </div>
-                <div class="col-12 col-lg-8 align-self-center mt-3 mt-md-0">
-                    <p class="section-body">My research focuses on <span class="intext-highlight" id="design">designing</span> and evaluating systems for <span class="intext-highlight" id="translational-science">translational science</span> that support real-world collaborative processes (e.g., self-help groups in online communities, co-designing) using <span class="intext-highlight" id="generative-ai">generative AI models</span>.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-    
-    <div class="row mt-5">
-        <div class="col-12 col-md-3 mb-3 mb-md-0">
-            <p style="font-size: 1rem;">WA license</p>
-        </div>
-        <div class="col-12 col-md-9 mb-3 mb-md-0">
-            <div class="row">
-                <div class="col-12 col-lg-4 align-self-center">
-                    <div class="head-card w-75 w-md-100 mx-auto">
-                        <div class="card-active">
-                            <div class="floating">
-                                <div class="thickness"></div>
-                                <div class="thickness"></div>
-                                <img src="{{ '/assets/images/main/license.svg' | relative_url }}">
-                            </div>
-                        </div>
-                    </div>
-                    <p class="venn-caption">↑ Hover over the card</p>
-                </div>
-                <div class="col-12 col-lg-8 align-self-center mt-3 mt-md-0">
-                    <p class="section-body">Interactive WA driver license</p>
-                </div>
-            </div>
-        </div>
-    </div>
-   
-</div>
 
-<style>
-    .intext-highlight {
-        text-decoration: none;
-        background-position-y: -0%;
-        background-image: linear-gradient( white 50%, #ffe13a 50%);
-        background-size: auto 175%;
-        font-weight: 400;
-        color: #000;
-    }
-
-
-.venn-caption {
-	font-size: 12px !important;
-	text-align: center;
-	font-weight: 300;
-	color: #666;
-}
-</style>
-
-<link rel="stylesheet" href="{{ '/assets/css/venn-diagram.css' | relative_url }}">
-<script src="https://d3js.org/d3.v4.min.js"></script>
-<script src="{{ '/assets/js/script.js' | relative_url }}"></script>
-<script src="{{ '/assets/js/venn.js' | relative_url }}"></script>
-<script src="{{ '/assets/js/venn-diagram.js' | relative_url }}"></script> -->
